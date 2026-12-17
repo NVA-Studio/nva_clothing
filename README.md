@@ -4,6 +4,18 @@ A free character creator, clothing store, barber shop and saved-outfits resource
 [NVA Studio](https://nva-studio.store). Every menu is drawn by **nva_lib** (required), so it looks like the rest of
 your NVA resources. Keyboard only, Lua 5.4, no SQL.
 
+<p align="center">
+  <img src="https://nva-studio.store/clothes1.png" alt="nva_clothing Preview 1" width="320" />
+  &nbsp;&nbsp;
+  <img src="https://nva-studio.store/clothes2.png" alt="nva_clothing Preview 2" width="320" />
+</p>
+
+<p align="left">
+  <a href="https://nva-studio.store/"><img src="https://nva-studio.store/button-nva-studio-store.png" alt="NVA Studio Store" height="144"></a>
+  &nbsp;
+  <a href="https://discord.gg/RpmfNkMaTZ"><img src="https://nva-studio.store/button-nva-studio-discord.png" alt="NVA Studio Discord" height="144"></a>
+</p>
+
 - **Character creator** for the freemode models: sex, heritage (22 mothers, 24 fathers, resemblance and skin tone),
   20 face features, hair (style, variant, colour, highlights), eyebrows, facial hair, makeup, blush, lipstick,
   eye colour, skin details, chest hair, and the full wardrobe.
