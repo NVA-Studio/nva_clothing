@@ -1,0 +1,72 @@
+NVA Studio Free Resource License
+Version 1.0, December 2026
+
+Copyright (c) 2026 NVA Studio (nva-studio.store). All rights reserved, except as
+granted below.
+
+This license covers "the Resource": the source code, files and documentation in
+this repository, and any copy of them, changed or unchanged. The Resource is free,
+and its source is public so you can read it, learn from it and adjust it for your
+own server. Being public does not make it open source: you may only use it as this
+license allows.
+
+1. WHAT YOU MAY DO
+
+   a. Download the Resource and run it on FiveM / RedM servers that you own or
+      run, including servers that make money (donations, memberships, shops).
+   b. Change the Resource for use on those servers.
+   c. Fork it on GitHub to send changes back to NVA Studio as a pull request.
+      GitHub's own Terms of Service also let people view and fork public
+      repositories on GitHub; that does not give anyone any of the rights
+      listed in section 2.
+
+2. WHAT YOU MAY NOT DO
+
+   Without written permission from NVA Studio, you may not:
+
+   a. Sell, resell, rent or sublicense the Resource, or any part of it, or any
+      changed version of it.
+   b. Put the Resource, or any part of it, inside anything that is sold or paid
+      for, including paid scripts, packs, bundles, subscriptions or "server
+      setups", or behind a paywall, Patreon, Tebex package or similar.
+   c. Re-upload, mirror or share the Resource, or a changed version of it,
+      anywhere else: other stores, marketplaces, websites, Discord servers,
+      file hosts, leak sites or repositories outside GitHub's fork feature.
+      Link people to this repository or to nva-studio.store instead.
+   d. Remove or change this license, the copyright notice, the "NVA Studio"
+      author field in fxmanifest.lua, or any credit in the Resource.
+   e. Claim the Resource, or a changed version of it, as your own work, or
+      suggest that you made it.
+   f. Escrow, obfuscate or encrypt the Resource, or a changed version of it,
+      for anyone else to use.
+   g. Use the names "NVA Studio" or "Next Visionary Arts", the NVA logo, or the
+      names of NVA Studio resources for your own products, or in a way that
+      suggests NVA Studio made or supports something it didn't.
+
+3. OTHER PEOPLE'S WORK
+
+   Some files may come from, or need, other projects (for example nva_lib, which
+   has its own license, or anything listed under credits in the README). Those
+   keep their own licenses. Nothing here gives you rights to them. Music, images
+   or other media you add are your responsibility.
+
+4. CONTRIBUTIONS
+
+   If you send a change (a pull request, a patch, or code in an issue), you
+   confirm you have the right to send it, and you let NVA Studio use, change and
+   publish it under any license, for free and forever.
+
+5. ENDING THIS LICENSE
+
+   If you break this license, your rights under it end straight away, and you
+   must stop using and delete every copy of the Resource you have. NVA Studio
+   may report copies that break it, for example with takedown notices to the
+   site, store or host.
+
+6. NO WARRANTY
+
+   The Resource is given "as is", without any warranty of any kind. NVA Studio
+   is not responsible for any damage, data loss or other problem that comes from
+   using it, as far as the law allows.
+
+Questions or permission requests: https://discord.gg/RpmfNkMaTZ

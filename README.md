@@ -138,3 +138,25 @@ is applied twice.
 
 `bridge/server.lua` returns the character id for each framework, and `bridge/client.lua` lists the events that mean
 "a character loaded". Add yours there.
+
+## License
+
+**nva_clothing is free, but it is not open source.** It's released under the
+[NVA Studio Free Resource License](LICENSE). In short:
+
+- ✅ Use it on servers you own or run, including servers that make money, and change it for your own server.
+- ❌ Don't sell it, put it in anything paid, re-upload it anywhere else, or remove the credits.
+- ❌ Don't claim it as your own or use the NVA Studio name or logo for your own products.
+
+Want to share it? Link to this repository or to [nva-studio.store/products/clothing](https://nva-studio.store/products/clothing).
+Questions or permission requests: [Discord](https://discord.gg/RpmfNkMaTZ).
+
+`nva_lib` is a separate NVA Studio resource with its own license; this repository only uses its exports.
+
+## Links
+
+- **Store:** [nva-studio.store/products/clothing](https://nva-studio.store/products/clothing)
+- **Docs:** [nva-studio.store/docs/clothing](https://nva-studio.store/docs/clothing)
+- **Support:** [Discord](https://discord.gg/RpmfNkMaTZ)
+
+© 2026 NVA Studio. All rights reserved except as granted in the [LICENSE](LICENSE).

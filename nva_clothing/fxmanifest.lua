@@ -1,3 +1,6 @@
+-- nva_clothing by NVA Studio (https://nva-studio.store)
+-- Free resource, NVA Studio Free Resource License: no reselling, re-uploading or removing credits. See LICENSE.
+
 fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
